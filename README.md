@@ -89,5 +89,6 @@ Este curso está diseñado para guiarte paso a paso a través de cada aspecto de
 - **[Ministry of Testing](https://www.ministryoftesting.com/)**: Comunidad de testers con recursos, foros y eventos.
 - **[Reddit - Software Testing](https://www.reddit.com/r/softwaretesting/)**: Comunidad en Reddit dedicada a discutir temas de testing y QA.
 - **[Software Testing Help](https://www.softwaretestinghelp.com/)**: Sitio web que ofrece tutoriales, guías y artículos sobre testing de software.  
+- **[QA-ace](https://qa-ace.com/en)**: Glosario gratuito de varias certificaciones ISTQB, guías de preparación y simulador interactivo de exámenes (en inglés).
 
 ¡Espero que disfrutes del curso y te conviertas en un excelente QA Manual! 🏆💻
